@@ -1,0 +1,41 @@
+@charset "utf-8";
+/* CSS Document */
+
+span{color:#783EA3;}
+.pozadina{
+	background-image: url("Slike/cute-orange-and-leaf-in-orange-background-for-fabric-seamless-pattern-vector.jpg")}
+
+p{
+	color: #2D0596;
+	font-size: 16px;
+	line-height: 18px;
+	width: 600px;
+	background-color: rgba(48,132,33,0.25);
+	padding; 20px;
+}
+
+a{
+	font-size: 20px;
+	color:#2D0596;
+	background-color: rgba(48,132,33,0.25);
+	padding: 5px;
+	line-height:35px;
+	border:thin #AA0CF7;
+}
+a:hover{
+	background-color: rgba(150,18,221,1.00);}
+
+h1{
+	font-family: "Ivan";
+	src:url("Dokumenti/IvanGarvanovic.ttf"));
+	font-size: 60px;
+	color: #2D0596
+}
+h2{color: #0c9600;
+font-size: 26px}
+
+img{height: 200px}
+
+
+@font-face{font-family: "Ivan";
+ src:url("Dokumenti/IvanGarvanovic.ttf")}
